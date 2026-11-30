@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [How much does an AI support agent actually cost to run?](https://mubashirhussain.com/blog/how-much-does-an-ai-support-agent-cost-to-run)
 - [How to build an AI email triage agent that drafts replies and never sends them](https://mubashirhussain.com/blog/build-an-ai-email-triage-agent-that-never-sends)
 - [How to give an AI agent memory without mixing up your customers](https://mubashirhussain.com/blog/give-an-ai-agent-memory-without-mixing-up-customers)
 - [What is prompt injection? A plain-English guide for business owners](https://mubashirhussain.com/blog/what-is-prompt-injection-plain-english-for-business-owners)
 - [How I&#39;d test an AI agent before I let it talk to customers](https://mubashirhussain.com/blog/how-id-test-an-ai-agent-before-i-let-it-talk-to-customers)
-- [How to connect Claude or ChatGPT to your CRM without handing over a password](https://mubashirhussain.com/blog/how-to-connect-claude-or-chatgpt-to-your-crm-without-handing-over-a-password)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
