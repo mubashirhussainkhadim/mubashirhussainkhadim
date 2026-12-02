@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Why your AI agent forgets mid-conversation, and what to do about it](https://mubashirhussain.com/blog/why-your-ai-agent-forgets-mid-conversation)
 - [How to add an AI chat widget to your website that answers from your docs](https://mubashirhussain.com/blog/add-an-ai-chat-widget-to-your-website-that-answers-from-your-docs)
 - [How much does an AI support agent actually cost to run?](https://mubashirhussain.com/blog/how-much-does-an-ai-support-agent-cost-to-run)
 - [How to build an AI email triage agent that drafts replies and never sends them](https://mubashirhussain.com/blog/build-an-ai-email-triage-agent-that-never-sends)
 - [How to give an AI agent memory without mixing up your customers](https://mubashirhussain.com/blog/give-an-ai-agent-memory-without-mixing-up-customers)
-- [What is prompt injection? A plain-English guide for business owners](https://mubashirhussain.com/blog/what-is-prompt-injection-plain-english-for-business-owners)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
