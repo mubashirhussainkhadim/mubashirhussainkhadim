@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [How to run a private FAQ assistant locally with Ollama](https://mubashirhussain.com/blog/run-a-private-faq-assistant-locally-with-ollama)
 - [How to extract invoices and receipts with AI, and still have a person check them](https://mubashirhussain.com/blog/extract-invoices-and-receipts-with-ai-and-a-human-check)
 - [Should you send customer chats to a cloud model?](https://mubashirhussain.com/blog/should-you-send-customer-chats-to-a-cloud-model)
 - [How to cap what an AI agent can spend](https://mubashirhussain.com/blog/cap-what-an-ai-agent-can-spend)
 - [How to use structured outputs so your AI agent returns JSON you can actually trust](https://mubashirhussain.com/blog/use-structured-outputs-so-your-ai-agent-returns-json-you-can-trust)
-- [What is tool use? A plain-English guide to function calling for business owners](https://mubashirhussain.com/blog/what-is-tool-use-plain-english-for-business-owners)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
