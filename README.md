@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
-- [How to run a private FAQ assistant locally with Ollama](https://mubashirhussain.com/blog/run-a-private-faq-assistant-locally-with-ollama)
-- [How to extract invoices and receipts with AI, and still have a person check them](https://mubashirhussain.com/blog/extract-invoices-and-receipts-with-ai-and-a-human-check)
-- [Should you send customer chats to a cloud model?](https://mubashirhussain.com/blog/should-you-send-customer-chats-to-a-cloud-model)
-- [How to cap what an AI agent can spend](https://mubashirhussain.com/blog/cap-what-an-ai-agent-can-spend)
-- [How to use structured outputs so your AI agent returns JSON you can actually trust](https://mubashirhussain.com/blog/use-structured-outputs-so-your-ai-agent-returns-json-you-can-trust)
+- [Why I wouldn&#39;t let an AI agent browse the open web on day one](https://mubashirhussain.com/blog/why-i-wouldnt-let-an-ai-agent-browse-the-open-web-on-day-one)
+- [Excel or a lab information system for a small lab? When each one makes sense](https://mubashirhussain.com/blog/excel-or-lims-for-a-small-lab)
+- [Free lab software in Pakistan: what exists, what paid software costs, and an Excel option](https://mubashirhussain.com/blog/free-lab-software-in-pakistan)
+- [Blood test report format in Excel: a free CBC and lipid report with ranges](https://mubashirhussain.com/blog/blood-test-report-format-in-excel)
+- [TikTok LIVE Studio login not working? 7 fixes, including the network error](https://mubashirhussain.com/blog/tiktok-live-studio-login-not-working)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
