@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [What is a system prompt? A plain-English guide for business owners](https://mubashirhussain.com/blog/what-is-a-system-prompt-plain-english-for-business-owners)
 - [Why I wouldn&#39;t let an AI agent browse the open web on day one](https://mubashirhussain.com/blog/why-i-wouldnt-let-an-ai-agent-browse-the-open-web-on-day-one)
 - [Excel or a lab information system for a small lab? When each one makes sense](https://mubashirhussain.com/blog/excel-or-lims-for-a-small-lab)
 - [Free lab software in Pakistan: what exists, what paid software costs, and an Excel option](https://mubashirhussain.com/blog/free-lab-software-in-pakistan)
 - [Blood test report format in Excel: a free CBC and lipid report with ranges](https://mubashirhussain.com/blog/blood-test-report-format-in-excel)
-- [TikTok LIVE Studio login not working? 7 fixes, including the network error](https://mubashirhussain.com/blog/tiktok-live-studio-login-not-working)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
