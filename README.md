@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Why your AI agent sounds so sure when it is guessing](https://mubashirhussain.com/blog/why-your-ai-agent-sounds-sure-when-it-is-guessing)
 - [How to make your AI agent cite the document it used](https://mubashirhussain.com/blog/make-your-ai-agent-cite-the-document-it-used)
 - [How to redact personal data before a chat reaches a cloud model](https://mubashirhussain.com/blog/redact-personal-data-before-a-chat-reaches-a-cloud-model)
 - [What is a system prompt? A plain-English guide for business owners](https://mubashirhussain.com/blog/what-is-a-system-prompt-plain-english-for-business-owners)
 - [Why I wouldn&#39;t let an AI agent browse the open web on day one](https://mubashirhussain.com/blog/why-i-wouldnt-let-an-ai-agent-browse-the-open-web-on-day-one)
-- [Excel or a lab information system for a small lab? When each one makes sense](https://mubashirhussain.com/blog/excel-or-lims-for-a-small-lab)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
