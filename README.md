@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [How to keep your AI documents dated, and retire the ones that are no longer true](https://mubashirhussain.com/blog/keep-your-ai-documents-dated-and-retire-the-old-ones)
 - [Why your documents matter more than the model you pick](https://mubashirhussain.com/blog/why-your-documents-matter-more-than-the-model)
 - [Why I wouldn&#39;t let an AI agent issue a refund on day one](https://mubashirhussain.com/blog/why-i-wouldnt-let-an-ai-agent-issue-a-refund-on-day-one)
 - [How to only offer appointment slots your calendar actually has](https://mubashirhussain.com/blog/only-offer-appointment-slots-your-calendar-actually-has)
 - [How to keep a golden-question set so your AI agent doesn&#39;t quietly get worse](https://mubashirhussain.com/blog/keep-a-golden-question-set-for-your-ai-agent)
-- [Why your AI agent sounds so sure when it is guessing](https://mubashirhussain.com/blog/why-your-ai-agent-sounds-sure-when-it-is-guessing)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
