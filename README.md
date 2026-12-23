@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [How to add a kill switch so you can turn the agent off](https://mubashirhussain.com/blog/add-a-kill-switch-so-you-can-turn-the-agent-off)
 - [How to hand a chat to a person without losing the transcript](https://mubashirhussain.com/blog/hand-a-chat-to-a-person-without-losing-the-transcript)
 - [What I&#39;d do when the model vendor has an outage](https://mubashirhussain.com/blog/what-id-do-when-the-model-vendor-has-an-outage)
 - [How to stop a visitor flooding your AI chat widget](https://mubashirhussain.com/blog/stop-a-visitor-flooding-your-ai-chat-widget)
 - [How to keep your AI documents dated, and retire the ones that are no longer true](https://mubashirhussain.com/blog/keep-your-ai-documents-dated-and-retire-the-old-ones)
-- [Why your documents matter more than the model you pick](https://mubashirhussain.com/blog/why-your-documents-matter-more-than-the-model)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
