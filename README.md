@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [How to show an after-hours message on your AI chat widget](https://mubashirhussain.com/blog/show-an-after-hours-message-on-your-ai-chat-widget)
 - [What I&#39;d leave running while the shop is shut](https://mubashirhussain.com/blog/what-id-leave-running-while-the-shop-is-shut)
 - [Why I wouldn&#39;t launch an AI agent on a holiday weekend](https://mubashirhussain.com/blog/why-i-wouldnt-launch-an-ai-agent-on-a-holiday-weekend)
 - [How to add a kill switch so you can turn the agent off](https://mubashirhussain.com/blog/add-a-kill-switch-so-you-can-turn-the-agent-off)
 - [How to hand a chat to a person without losing the transcript](https://mubashirhussain.com/blog/hand-a-chat-to-a-person-without-losing-the-transcript)
-- [What I&#39;d do when the model vendor has an outage](https://mubashirhussain.com/blog/what-id-do-when-the-model-vendor-has-an-outage)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
