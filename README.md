@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [A 2027 plan for a small-business AI agent](https://mubashirhussain.com/blog/a-2027-plan-for-a-small-business-ai-agent)
 - [How to review a year of AI agent logs before January](https://mubashirhussain.com/blog/review-a-year-of-ai-agent-logs-before-january)
 - [When a published FAQ is enough, and you don&#39;t need an agent yet](https://mubashirhussain.com/blog/when-a-published-faq-is-enough-and-you-dont-need-an-agent)
 - [How to turn missed questions into new FAQ pages](https://mubashirhussain.com/blog/turn-missed-questions-into-new-faq-pages)
 - [How to expire chat history after a set number of days](https://mubashirhussain.com/blog/expire-chat-history-after-a-set-number-of-days)
-- [How to show an after-hours message on your AI chat widget](https://mubashirhussain.com/blog/show-an-after-hours-message-on-your-ai-chat-widget)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
