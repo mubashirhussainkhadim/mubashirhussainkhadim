@@ -77,11 +77,11 @@ More, including [CrawlReady AI](https://mubashirhussain.com/projects/crawlready-
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [What is an embedding? Plain English for business owners](https://mubashirhussain.com/blog/what-is-an-embedding-plain-english-for-business-owners)
 - [How to write a one-page brief before you build an AI agent](https://mubashirhussain.com/blog/how-to-write-a-one-page-brief-before-you-build-an-ai-agent)
 - [A 2027 plan for a small-business AI agent](https://mubashirhussain.com/blog/a-2027-plan-for-a-small-business-ai-agent)
 - [How to review a year of AI agent logs before January](https://mubashirhussain.com/blog/review-a-year-of-ai-agent-logs-before-january)
 - [When a published FAQ is enough, and you don&#39;t need an agent yet](https://mubashirhussain.com/blog/when-a-published-faq-is-enough-and-you-dont-need-an-agent)
-- [How to turn missed questions into new FAQ pages](https://mubashirhussain.com/blog/turn-missed-questions-into-new-faq-pages)
 <!-- BLOG-POST-LIST:END -->
 
 [Read all articles →](https://mubashirhussain.com/blogs)
